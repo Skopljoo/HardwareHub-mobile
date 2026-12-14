@@ -1,0 +1,2667 @@
+{
+ "version": 2,
+ "components": [
+  {
+   "id": "cpu-intel-core-i5-8400",
+   "category": "cpu",
+   "name": "Intel Core i5-8400",
+   "brand": "Intel",
+   "price": 140.0,
+   "year": 2017,
+   "generation": "Intel 8. gen (Coffee Lake)",
+   "tdp": 65,
+   "specs": {
+    "socket": "LGA1151",
+    "cores": 6,
+    "threads": 6,
+    "baseClockGhz": 2.8,
+    "boostClockGhz": 4.0,
+    "integratedGraphics": true,
+    "wiki": "Coffee Lake",
+    "searchQuery": "Core i5-8400"
+   }
+  },
+  {
+   "id": "cpu-intel-core-i7-9700k",
+   "category": "cpu",
+   "name": "Intel Core i7-9700K",
+   "brand": "Intel",
+   "price": 260.0,
+   "year": 2018,
+   "generation": "Intel 9. gen (Coffee Lake-R)",
+   "tdp": 95,
+   "specs": {
+    "socket": "LGA1151",
+    "cores": 8,
+    "threads": 8,
+    "baseClockGhz": 3.6,
+    "boostClockGhz": 4.9,
+    "integratedGraphics": true,
+    "wiki": "Coffee Lake",
+    "searchQuery": "Core i7-9700K"
+   }
+  },
+  {
+   "id": "cpu-intel-core-i5-10400f",
+   "category": "cpu",
+   "name": "Intel Core i5-10400F",
+   "brand": "Intel",
+   "price": 180.0,
+   "year": 2020,
+   "generation": "Intel 10. gen (Comet Lake)",
+   "tdp": 65,
+   "specs": {
+    "socket": "LGA1200",
+    "cores": 6,
+    "threads": 12,
+    "baseClockGhz": 2.9,
+    "boostClockGhz": 4.3,
+    "integratedGraphics": false,
+    "wiki": "Comet Lake",
+    "searchQuery": "Core i5-10400F"
+   }
+  },
+  {
+   "id": "cpu-intel-core-i7-10700k",
+   "category": "cpu",
+   "name": "Intel Core i7-10700K",
+   "brand": "Intel",
+   "price": 350.0,
+   "year": 2020,
+   "generation": "Intel 10. gen (Comet Lake)",
+   "tdp": 125,
+   "specs": {
+    "socket": "LGA1200",
+    "cores": 8,
+    "threads": 16,
+    "baseClockGhz": 3.8,
+    "boostClockGhz": 5.1,
+    "integratedGraphics": true,
+    "wiki": "Comet Lake",
+    "searchQuery": "Core i7-10700K"
+   }
+  },
+  {
+   "id": "cpu-intel-core-i5-12400f",
+   "category": "cpu",
+   "name": "Intel Core i5-12400F",
+   "brand": "Intel",
+   "price": 230.0,
+   "year": 2022,
+   "generation": "Intel 12. gen (Alder Lake)",
+   "tdp": 65,
+   "specs": {
+    "socket": "LGA1700",
+    "cores": 6,
+    "threads": 12,
+    "baseClockGhz": 2.5,
+    "boostClockGhz": 4.4,
+    "integratedGraphics": false,
+    "wiki": "Alder Lake",
+    "searchQuery": "Core i5-12400F"
+   }
+  },
+  {
+   "id": "cpu-intel-core-i5-13600k",
+   "category": "cpu",
+   "name": "Intel Core i5-13600K",
+   "brand": "Intel",
+   "price": 520.0,
+   "year": 2022,
+   "generation": "Intel 13. gen (Raptor Lake)",
+   "tdp": 125,
+   "specs": {
+    "socket": "LGA1700",
+    "cores": 14,
+    "threads": 20,
+    "baseClockGhz": 3.5,
+    "boostClockGhz": 5.1,
+    "integratedGraphics": true,
+    "wiki": "Raptor Lake",
+    "searchQuery": "Core i5-13600K"
+   }
+  },
+  {
+   "id": "cpu-intel-core-i7-14700k",
+   "category": "cpu",
+   "name": "Intel Core i7-14700K",
+   "brand": "Intel",
+   "price": 720.0,
+   "year": 2023,
+   "generation": "Intel 14. gen (Raptor Lake-R)",
+   "tdp": 125,
+   "specs": {
+    "socket": "LGA1700",
+    "cores": 20,
+    "threads": 28,
+    "baseClockGhz": 3.4,
+    "boostClockGhz": 5.6,
+    "integratedGraphics": true,
+    "wiki": "Raptor Lake",
+    "searchQuery": "Core i7-14700K"
+   }
+  },
+  {
+   "id": "cpu-intel-core-i9-14900k",
+   "category": "cpu",
+   "name": "Intel Core i9-14900K",
+   "brand": "Intel",
+   "price": 900.0,
+   "year": 2023,
+   "generation": "Intel 14. gen (Raptor Lake-R)",
+   "tdp": 125,
+   "specs": {
+    "socket": "LGA1700",
+    "cores": 24,
+    "threads": 32,
+    "baseClockGhz": 3.2,
+    "boostClockGhz": 6.0,
+    "integratedGraphics": true,
+    "wiki": "Raptor Lake",
+    "searchQuery": "Core i9-14900K"
+   }
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-245k",
+   "category": "cpu",
+   "name": "Intel Core Ultra 5 245K",
+   "brand": "Intel",
+   "price": 520.0,
+   "year": 2024,
+   "generation": "Intel Core Ultra 200S (Arrow Lake)",
+   "tdp": 125,
+   "specs": {
+    "socket": "LGA1851",
+    "cores": 14,
+    "threads": 14,
+    "baseClockGhz": 4.2,
+    "boostClockGhz": 5.2,
+    "integratedGraphics": true,
+    "wiki": "Arrow Lake (microprocessor)",
+    "searchQuery": "Core Ultra 5 245K"
+   }
+  },
+  {
+   "id": "cpu-intel-core-ultra-7-265k",
+   "category": "cpu",
+   "name": "Intel Core Ultra 7 265K",
+   "brand": "Intel",
+   "price": 640.0,
+   "year": 2024,
+   "generation": "Intel Core Ultra 200S (Arrow Lake)",
+   "tdp": 125,
+   "specs": {
+    "socket": "LGA1851",
+    "cores": 20,
+    "threads": 20,
+    "baseClockGhz": 3.9,
+    "boostClockGhz": 5.5,
+    "integratedGraphics": true,
+    "wiki": "Arrow Lake (microprocessor)",
+    "searchQuery": "Core Ultra 7 265K"
+   }
+  },
+  {
+   "id": "cpu-intel-core-ultra-9-285k",
+   "category": "cpu",
+   "name": "Intel Core Ultra 9 285K",
+   "brand": "Intel",
+   "price": 1150.0,
+   "year": 2024,
+   "generation": "Intel Core Ultra 200S (Arrow Lake)",
+   "tdp": 125,
+   "specs": {
+    "socket": "LGA1851",
+    "cores": 24,
+    "threads": 24,
+    "baseClockGhz": 3.7,
+    "boostClockGhz": 5.7,
+    "integratedGraphics": true,
+    "wiki": "Arrow Lake (microprocessor)",
+    "searchQuery": "Core Ultra 9 285K"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-5-2600",
+   "category": "cpu",
+   "name": "AMD Ryzen 5 2600",
+   "brand": "AMD",
+   "price": 120.0,
+   "year": 2018,
+   "generation": "AMD Ryzen 2000 (Zen+)",
+   "tdp": 65,
+   "specs": {
+    "socket": "AM4",
+    "cores": 6,
+    "threads": 12,
+    "baseClockGhz": 3.4,
+    "boostClockGhz": 3.9,
+    "integratedGraphics": false,
+    "wiki": "Zen+",
+    "searchQuery": "Ryzen 5 2600"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-7-3700x",
+   "category": "cpu",
+   "name": "AMD Ryzen 7 3700X",
+   "brand": "AMD",
+   "price": 250.0,
+   "year": 2019,
+   "generation": "AMD Ryzen 3000 (Zen 2)",
+   "tdp": 65,
+   "specs": {
+    "socket": "AM4",
+    "cores": 8,
+    "threads": 16,
+    "baseClockGhz": 3.6,
+    "boostClockGhz": 4.4,
+    "integratedGraphics": false,
+    "wiki": "Zen 2",
+    "searchQuery": "Ryzen 7 3700X"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-5-5600x",
+   "category": "cpu",
+   "name": "AMD Ryzen 5 5600X",
+   "brand": "AMD",
+   "price": 260.0,
+   "year": 2020,
+   "generation": "AMD Ryzen 5000 (Zen 3)",
+   "tdp": 65,
+   "specs": {
+    "socket": "AM4",
+    "cores": 6,
+    "threads": 12,
+    "baseClockGhz": 3.7,
+    "boostClockGhz": 4.6,
+    "integratedGraphics": false,
+    "wiki": "Zen 3",
+    "searchQuery": "Ryzen 5 5600X"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-7-5800x3d",
+   "category": "cpu",
+   "name": "AMD Ryzen 7 5800X3D",
+   "brand": "AMD",
+   "price": 600.0,
+   "year": 2022,
+   "generation": "AMD Ryzen 5000 (Zen 3)",
+   "tdp": 105,
+   "specs": {
+    "socket": "AM4",
+    "cores": 8,
+    "threads": 16,
+    "baseClockGhz": 3.4,
+    "boostClockGhz": 4.5,
+    "integratedGraphics": false,
+    "wiki": "Zen 3",
+    "searchQuery": "Ryzen 7 5800X3D"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-5-7600x",
+   "category": "cpu",
+   "name": "AMD Ryzen 5 7600X",
+   "brand": "AMD",
+   "price": 380.0,
+   "year": 2022,
+   "generation": "AMD Ryzen 7000 (Zen 4)",
+   "tdp": 105,
+   "specs": {
+    "socket": "AM5",
+    "cores": 6,
+    "threads": 12,
+    "baseClockGhz": 4.7,
+    "boostClockGhz": 5.3,
+    "integratedGraphics": true,
+    "wiki": "Zen 4",
+    "searchQuery": "Ryzen 5 7600X"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-7-7800x3d",
+   "category": "cpu",
+   "name": "AMD Ryzen 7 7800X3D",
+   "brand": "AMD",
+   "price": 750.0,
+   "year": 2023,
+   "generation": "AMD Ryzen 7000 (Zen 4)",
+   "tdp": 120,
+   "specs": {
+    "socket": "AM5",
+    "cores": 8,
+    "threads": 16,
+    "baseClockGhz": 4.2,
+    "boostClockGhz": 5.0,
+    "integratedGraphics": true,
+    "wiki": "Zen 4",
+    "searchQuery": "Ryzen 7 7800X3D"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-9-7950x",
+   "category": "cpu",
+   "name": "AMD Ryzen 9 7950X",
+   "brand": "AMD",
+   "price": 950.0,
+   "year": 2022,
+   "generation": "AMD Ryzen 7000 (Zen 4)",
+   "tdp": 170,
+   "specs": {
+    "socket": "AM5",
+    "cores": 16,
+    "threads": 32,
+    "baseClockGhz": 4.5,
+    "boostClockGhz": 5.7,
+    "integratedGraphics": true,
+    "wiki": "Zen 4",
+    "searchQuery": "Ryzen 9 7950X"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-7-9700x",
+   "category": "cpu",
+   "name": "AMD Ryzen 7 9700X",
+   "brand": "AMD",
+   "price": 620.0,
+   "year": 2024,
+   "generation": "AMD Ryzen 9000 (Zen 5)",
+   "tdp": 65,
+   "specs": {
+    "socket": "AM5",
+    "cores": 8,
+    "threads": 16,
+    "baseClockGhz": 3.8,
+    "boostClockGhz": 5.5,
+    "integratedGraphics": true,
+    "wiki": "Zen 5",
+    "searchQuery": "Ryzen 7 9700X"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-7-9800x3d",
+   "category": "cpu",
+   "name": "AMD Ryzen 7 9800X3D",
+   "brand": "AMD",
+   "price": 950.0,
+   "year": 2024,
+   "generation": "AMD Ryzen 9000 (Zen 5)",
+   "tdp": 120,
+   "specs": {
+    "socket": "AM5",
+    "cores": 8,
+    "threads": 16,
+    "baseClockGhz": 4.7,
+    "boostClockGhz": 5.2,
+    "integratedGraphics": true,
+    "wiki": "Zen 5",
+    "searchQuery": "Ryzen 7 9800X3D"
+   }
+  },
+  {
+   "id": "cpu-amd-ryzen-9-9950x",
+   "category": "cpu",
+   "name": "AMD Ryzen 9 9950X",
+   "brand": "AMD",
+   "price": 1150.0,
+   "year": 2024,
+   "generation": "AMD Ryzen 9000 (Zen 5)",
+   "tdp": 170,
+   "specs": {
+    "socket": "AM5",
+    "cores": 16,
+    "threads": 32,
+    "baseClockGhz": 4.3,
+    "boostClockGhz": 5.7,
+    "integratedGraphics": true,
+    "wiki": "Zen 5",
+    "searchQuery": "Ryzen 9 9950X"
+   }
+  },
+  {
+   "id": "cooler-amd-wraith-stealth",
+   "category": "cooler",
+   "name": "AMD Wraith Stealth",
+   "brand": "AMD",
+   "price": 25.0,
+   "year": 2018,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 65,
+    "heightMm": 54,
+    "wiki": "Computer cooling",
+    "searchQuery": "AMD Wraith Stealth"
+   }
+  },
+  {
+   "id": "cooler-arctic-freezer-34-esports-duo",
+   "category": "cooler",
+   "name": "Arctic Freezer 34 eSports DUO",
+   "brand": "Arctic",
+   "price": 80.0,
+   "year": 2019,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "AM4"
+    ],
+    "maxTdp": 150,
+    "heightMm": 157,
+    "wiki": "Computer cooling",
+    "searchQuery": "Arctic Freezer 34 eSports DUO"
+   }
+  },
+  {
+   "id": "cooler-cooler-master-hyper-212-black",
+   "category": "cooler",
+   "name": "Cooler Master Hyper 212 Black",
+   "brand": "Cooler Master",
+   "price": 70.0,
+   "year": 2020,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 150,
+    "heightMm": 158,
+    "wiki": "Computer cooling",
+    "searchQuery": "Cooler Master Hyper 212 Black"
+   }
+  },
+  {
+   "id": "cooler-be-quiet-pure-rock-2",
+   "category": "cooler",
+   "name": "be quiet! Pure Rock 2",
+   "brand": "be quiet!",
+   "price": 85.0,
+   "year": 2020,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 150,
+    "heightMm": 155,
+    "wiki": "Computer cooling",
+    "searchQuery": "be quiet! Pure Rock 2"
+   }
+  },
+  {
+   "id": "cooler-noctua-nh-l9i",
+   "category": "cooler",
+   "name": "Noctua NH-L9i",
+   "brand": "Noctua",
+   "price": 100.0,
+   "year": 2016,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851"
+    ],
+    "maxTdp": 65,
+    "heightMm": 37,
+    "wiki": "Computer cooling",
+    "searchQuery": "Noctua NH-L9i"
+   }
+  },
+  {
+   "id": "cooler-noctua-nh-u12s-redux",
+   "category": "cooler",
+   "name": "Noctua NH-U12S redux",
+   "brand": "Noctua",
+   "price": 100.0,
+   "year": 2020,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 165,
+    "heightMm": 158,
+    "wiki": "Computer cooling",
+    "searchQuery": "Noctua NH-U12S redux"
+   }
+  },
+  {
+   "id": "cooler-deepcool-ak400",
+   "category": "cooler",
+   "name": "DeepCool AK400",
+   "brand": "DeepCool",
+   "price": 70.0,
+   "year": 2022,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 220,
+    "heightMm": 155,
+    "wiki": "Computer cooling",
+    "searchQuery": "DeepCool AK400"
+   }
+  },
+  {
+   "id": "cooler-thermalright-peerless-assassin-120-se",
+   "category": "cooler",
+   "name": "Thermalright Peerless Assassin 120 SE",
+   "brand": "Thermalright",
+   "price": 85.0,
+   "year": 2022,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 245,
+    "heightMm": 155,
+    "wiki": "Computer cooling",
+    "searchQuery": "Thermalright Peerless Assassin 120 SE"
+   }
+  },
+  {
+   "id": "cooler-noctua-nh-d15-chromax-black",
+   "category": "cooler",
+   "name": "Noctua NH-D15 chromax.black",
+   "brand": "Noctua",
+   "price": 230.0,
+   "year": 2021,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 250,
+    "heightMm": 165,
+    "wiki": "Computer cooling",
+    "searchQuery": "Noctua NH-D15 chromax.black"
+   }
+  },
+  {
+   "id": "cooler-be-quiet-dark-rock-pro-5",
+   "category": "cooler",
+   "name": "be quiet! Dark Rock Pro 5",
+   "brand": "be quiet!",
+   "price": 200.0,
+   "year": 2023,
+   "generation": "Zračni",
+   "tdp": 5,
+   "specs": {
+    "type": "Zračni",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 270,
+    "heightMm": 168,
+    "wiki": "Computer cooling",
+    "searchQuery": "be quiet! Dark Rock Pro 5"
+   }
+  },
+  {
+   "id": "cooler-corsair-icue-h100i-elite-capellix-xt",
+   "category": "cooler",
+   "name": "Corsair iCUE H100i Elite Capellix XT",
+   "brand": "Corsair",
+   "price": 300.0,
+   "year": 2022,
+   "generation": "AIO vodeno",
+   "tdp": 15,
+   "specs": {
+    "type": "AIO",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 250,
+    "heightMm": 52,
+    "radiatorMm": 240,
+    "wiki": "Computer cooling",
+    "searchQuery": "Corsair iCUE H100i Elite Capellix XT"
+   }
+  },
+  {
+   "id": "cooler-arctic-liquid-freezer-iii-360",
+   "category": "cooler",
+   "name": "Arctic Liquid Freezer III 360",
+   "brand": "Arctic",
+   "price": 230.0,
+   "year": 2023,
+   "generation": "AIO vodeno",
+   "tdp": 15,
+   "specs": {
+    "type": "AIO",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 350,
+    "heightMm": 53,
+    "radiatorMm": 360,
+    "wiki": "Computer cooling",
+    "searchQuery": "Arctic Liquid Freezer III 360"
+   }
+  },
+  {
+   "id": "cooler-nzxt-kraken-360-2023",
+   "category": "cooler",
+   "name": "NZXT Kraken 360 (2023)",
+   "brand": "NZXT",
+   "price": 380.0,
+   "year": 2023,
+   "generation": "AIO vodeno",
+   "tdp": 15,
+   "specs": {
+    "type": "AIO",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 300,
+    "heightMm": 53,
+    "radiatorMm": 360,
+    "wiki": "Computer cooling",
+    "searchQuery": "NZXT Kraken 360"
+   }
+  },
+  {
+   "id": "cooler-corsair-icue-link-h150i-rgb",
+   "category": "cooler",
+   "name": "Corsair iCUE LINK H150i RGB",
+   "brand": "Corsair",
+   "price": 420.0,
+   "year": 2023,
+   "generation": "AIO vodeno",
+   "tdp": 15,
+   "specs": {
+    "type": "AIO",
+    "sockets": [
+     "LGA1151",
+     "LGA1200",
+     "LGA1700",
+     "LGA1851",
+     "AM4",
+     "AM5"
+    ],
+    "maxTdp": 300,
+    "heightMm": 52,
+    "radiatorMm": 360,
+    "wiki": "Computer cooling",
+    "searchQuery": "Corsair iCUE LINK H150i RGB"
+   }
+  },
+  {
+   "id": "motherboard-asus-prime-b360m-a",
+   "category": "motherboard",
+   "name": "ASUS PRIME B360M-A",
+   "brand": "ASUS",
+   "price": 120.0,
+   "year": 2018,
+   "generation": "LGA1151 / B360",
+   "tdp": 40,
+   "specs": {
+    "socket": "LGA1151",
+    "chipset": "B360",
+    "formFactor": "Micro-ATX",
+    "ramType": "DDR4",
+    "ramSlots": 4,
+    "maxRamGb": 64,
+    "m2Slots": 2,
+    "wiki": "LGA 1151",
+    "searchQuery": "ASUS PRIME B360M-A"
+   }
+  },
+  {
+   "id": "motherboard-msi-z390-a-pro",
+   "category": "motherboard",
+   "name": "MSI Z390-A PRO",
+   "brand": "MSI",
+   "price": 180.0,
+   "year": 2018,
+   "generation": "LGA1151 / Z390",
+   "tdp": 50,
+   "specs": {
+    "socket": "LGA1151",
+    "chipset": "Z390",
+    "formFactor": "ATX",
+    "ramType": "DDR4",
+    "ramSlots": 4,
+    "maxRamGb": 64,
+    "m2Slots": 1,
+    "wiki": "LGA 1151",
+    "searchQuery": "MSI Z390-A PRO"
+   }
+  },
+  {
+   "id": "motherboard-gigabyte-b460m-ds3h",
+   "category": "motherboard",
+   "name": "Gigabyte B460M DS3H",
+   "brand": "Gigabyte",
+   "price": 150.0,
+   "year": 2020,
+   "generation": "LGA1200 / B460",
+   "tdp": 40,
+   "specs": {
+    "socket": "LGA1200",
+    "chipset": "B460",
+    "formFactor": "Micro-ATX",
+    "ramType": "DDR4",
+    "ramSlots": 4,
+    "maxRamGb": 128,
+    "m2Slots": 1,
+    "wiki": "LGA 1200",
+    "searchQuery": "Gigabyte B460M DS3H"
+   }
+  },
+  {
+   "id": "motherboard-msi-mag-b560-tomahawk-wifi",
+   "category": "motherboard",
+   "name": "MSI MAG B560 TOMAHAWK WIFI",
+   "brand": "MSI",
+   "price": 280.0,
+   "year": 2021,
+   "generation": "LGA1200 / B560",
+   "tdp": 50,
+   "specs": {
+    "socket": "LGA1200",
+    "chipset": "B560",
+    "formFactor": "ATX",
+    "ramType": "DDR4",
+    "ramSlots": 4,
+    "maxRamGb": 128,
+    "m2Slots": 2,
+    "wiki": "LGA 1200",
+    "searchQuery": "MSI MAG B560 TOMAHAWK WIFI"
+   }
+  },
+  {
+   "id": "motherboard-asus-tuf-gaming-b760m-plus-wifi-d4",
+   "category": "motherboard",
+   "name": "ASUS TUF GAMING B760M-PLUS WIFI D4",
+   "brand": "ASUS",
+   "price": 300.0,
+   "year": 2023,
+   "generation": "LGA1700 / B760",
+   "tdp": 40,
+   "specs": {
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "formFactor": "Micro-ATX",
+    "ramType": "DDR4",
+    "ramSlots": 4,
+    "maxRamGb": 128,
+    "m2Slots": 2,
+    "wiki": "LGA 1700",
+    "searchQuery": "ASUS TUF GAMING B760M-PLUS WIFI D4"
+   }
+  },
+  {
+   "id": "motherboard-msi-pro-b760m-a-wifi",
+   "category": "motherboard",
+   "name": "MSI PRO B760M-A WIFI",
+   "brand": "MSI",
+   "price": 320.0,
+   "year": 2023,
+   "generation": "LGA1700 / B760",
+   "tdp": 40,
+   "specs": {
+    "socket": "LGA1700",
+    "chipset": "B760",
+    "formFactor": "Micro-ATX",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "m2Slots": 2,
+    "wiki": "LGA 1700",
+    "searchQuery": "MSI PRO B760M-A WIFI"
+   }
+  },
+  {
+   "id": "motherboard-gigabyte-z790-aorus-elite-ax",
+   "category": "motherboard",
+   "name": "Gigabyte Z790 AORUS ELITE AX",
+   "brand": "Gigabyte",
+   "price": 480.0,
+   "year": 2022,
+   "generation": "LGA1700 / Z790",
+   "tdp": 50,
+   "specs": {
+    "socket": "LGA1700",
+    "chipset": "Z790",
+    "formFactor": "ATX",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "m2Slots": 4,
+    "wiki": "LGA 1700",
+    "searchQuery": "Gigabyte Z790 AORUS ELITE AX"
+   }
+  },
+  {
+   "id": "motherboard-asus-rog-strix-z790-i-gaming-wifi",
+   "category": "motherboard",
+   "name": "ASUS ROG STRIX Z790-I GAMING WIFI",
+   "brand": "ASUS",
+   "price": 800.0,
+   "year": 2022,
+   "generation": "LGA1700 / Z790",
+   "tdp": 35,
+   "specs": {
+    "socket": "LGA1700",
+    "chipset": "Z790",
+    "formFactor": "Mini-ITX",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 96,
+    "m2Slots": 2,
+    "wiki": "LGA 1700",
+    "searchQuery": "ASUS ROG STRIX Z790-I GAMING WIFI"
+   }
+  },
+  {
+   "id": "motherboard-asus-prime-z890-p-wifi",
+   "category": "motherboard",
+   "name": "ASUS PRIME Z890-P WIFI",
+   "brand": "ASUS",
+   "price": 450.0,
+   "year": 2024,
+   "generation": "LGA1851 / Z890",
+   "tdp": 50,
+   "specs": {
+    "socket": "LGA1851",
+    "chipset": "Z890",
+    "formFactor": "ATX",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "m2Slots": 4,
+    "wiki": "LGA 1851",
+    "searchQuery": "ASUS PRIME Z890-P WIFI"
+   }
+  },
+  {
+   "id": "motherboard-msi-mag-z890-tomahawk-wifi",
+   "category": "motherboard",
+   "name": "MSI MAG Z890 TOMAHAWK WIFI",
+   "brand": "MSI",
+   "price": 650.0,
+   "year": 2024,
+   "generation": "LGA1851 / Z890",
+   "tdp": 50,
+   "specs": {
+    "socket": "LGA1851",
+    "chipset": "Z890",
+    "formFactor": "ATX",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "m2Slots": 4,
+    "wiki": "LGA 1851",
+    "searchQuery": "MSI MAG Z890 TOMAHAWK WIFI"
+   }
+  },
+  {
+   "id": "motherboard-asrock-b450m-pro4",
+   "category": "motherboard",
+   "name": "ASRock B450M Pro4",
+   "brand": "ASRock",
+   "price": 140.0,
+   "year": 2018,
+   "generation": "AM4 / B450",
+   "tdp": 40,
+   "specs": {
+    "socket": "AM4",
+    "chipset": "B450",
+    "formFactor": "Micro-ATX",
+    "ramType": "DDR4",
+    "ramSlots": 4,
+    "maxRamGb": 128,
+    "m2Slots": 2,
+    "wiki": "Socket AM4",
+    "searchQuery": "ASRock B450M Pro4"
+   }
+  },
+  {
+   "id": "motherboard-msi-mag-b550-tomahawk",
+   "category": "motherboard",
+   "name": "MSI MAG B550 TOMAHAWK",
+   "brand": "MSI",
+   "price": 280.0,
+   "year": 2020,
+   "generation": "AM4 / B550",
+   "tdp": 50,
+   "specs": {
+    "socket": "AM4",
+    "chipset": "B550",
+    "formFactor": "ATX",
+    "ramType": "DDR4",
+    "ramSlots": 4,
+    "maxRamGb": 128,
+    "m2Slots": 2,
+    "wiki": "Socket AM4",
+    "searchQuery": "MSI MAG B550 TOMAHAWK"
+   }
+  },
+  {
+   "id": "motherboard-asus-rog-strix-b550-i-gaming",
+   "category": "motherboard",
+   "name": "ASUS ROG STRIX B550-I GAMING",
+   "brand": "ASUS",
+   "price": 420.0,
+   "year": 2020,
+   "generation": "AM4 / B550",
+   "tdp": 35,
+   "specs": {
+    "socket": "AM4",
+    "chipset": "B550",
+    "formFactor": "Mini-ITX",
+    "ramType": "DDR4",
+    "ramSlots": 2,
+    "maxRamGb": 64,
+    "m2Slots": 2,
+    "wiki": "Socket AM4",
+    "searchQuery": "ASUS ROG STRIX B550-I GAMING"
+   }
+  },
+  {
+   "id": "motherboard-msi-pro-b650m-a-wifi",
+   "category": "motherboard",
+   "name": "MSI PRO B650M-A WIFI",
+   "brand": "MSI",
+   "price": 330.0,
+   "year": 2022,
+   "generation": "AM5 / B650",
+   "tdp": 40,
+   "specs": {
+    "socket": "AM5",
+    "chipset": "B650",
+    "formFactor": "Micro-ATX",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "m2Slots": 2,
+    "wiki": "Socket AM5",
+    "searchQuery": "MSI PRO B650M-A WIFI"
+   }
+  },
+  {
+   "id": "motherboard-gigabyte-b650-aorus-elite-ax",
+   "category": "motherboard",
+   "name": "Gigabyte B650 AORUS ELITE AX",
+   "brand": "Gigabyte",
+   "price": 450.0,
+   "year": 2022,
+   "generation": "AM5 / B650",
+   "tdp": 50,
+   "specs": {
+    "socket": "AM5",
+    "chipset": "B650",
+    "formFactor": "ATX",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 192,
+    "m2Slots": 3,
+    "wiki": "Socket AM5",
+    "searchQuery": "Gigabyte B650 AORUS ELITE AX"
+   }
+  },
+  {
+   "id": "motherboard-asrock-b850i-lightning-wifi",
+   "category": "motherboard",
+   "name": "ASRock B850I Lightning WiFi",
+   "brand": "ASRock",
+   "price": 520.0,
+   "year": 2025,
+   "generation": "AM5 / B850",
+   "tdp": 35,
+   "specs": {
+    "socket": "AM5",
+    "chipset": "B850",
+    "formFactor": "Mini-ITX",
+    "ramType": "DDR5",
+    "ramSlots": 2,
+    "maxRamGb": 128,
+    "m2Slots": 2,
+    "wiki": "Socket AM5",
+    "searchQuery": "ASRock B850I Lightning WiFi"
+   }
+  },
+  {
+   "id": "motherboard-asus-rog-strix-x870e-e-gaming-wifi",
+   "category": "motherboard",
+   "name": "ASUS ROG STRIX X870E-E GAMING WIFI",
+   "brand": "ASUS",
+   "price": 1050.0,
+   "year": 2024,
+   "generation": "AM5 / X870E",
+   "tdp": 50,
+   "specs": {
+    "socket": "AM5",
+    "chipset": "X870E",
+    "formFactor": "ATX",
+    "ramType": "DDR5",
+    "ramSlots": 4,
+    "maxRamGb": 256,
+    "m2Slots": 5,
+    "wiki": "Socket AM5",
+    "searchQuery": "ASUS ROG STRIX X870E-E GAMING WIFI"
+   }
+  },
+  {
+   "id": "ram-kingston-fury-beast-8gb-1x8gb-ddr4-3200",
+   "category": "ram",
+   "name": "Kingston FURY Beast 8GB (1x8GB) DDR4-3200",
+   "brand": "Kingston",
+   "price": 45.0,
+   "year": 2019,
+   "generation": "DDR4",
+   "tdp": 3,
+   "specs": {
+    "ramType": "DDR4",
+    "capacityGb": 8,
+    "modules": 1,
+    "speedMhz": 3200,
+    "casLatency": 16,
+    "wiki": "DDR4 SDRAM",
+    "searchQuery": "Kingston FURY Beast 8GB DDR4-3200"
+   }
+  },
+  {
+   "id": "ram-crucial-16gb-1x16gb-ddr4-3200",
+   "category": "ram",
+   "name": "Crucial 16GB (1x16GB) DDR4-3200",
+   "brand": "Crucial",
+   "price": 70.0,
+   "year": 2020,
+   "generation": "DDR4",
+   "tdp": 3,
+   "specs": {
+    "ramType": "DDR4",
+    "capacityGb": 16,
+    "modules": 1,
+    "speedMhz": 3200,
+    "casLatency": 22,
+    "wiki": "DDR4 SDRAM",
+    "searchQuery": "Crucial 16GB DDR4-3200"
+   }
+  },
+  {
+   "id": "ram-kingston-fury-beast-16gb-2x8gb-ddr4-3200",
+   "category": "ram",
+   "name": "Kingston FURY Beast 16GB (2x8GB) DDR4-3200",
+   "brand": "Kingston",
+   "price": 80.0,
+   "year": 2019,
+   "generation": "DDR4",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR4",
+    "capacityGb": 16,
+    "modules": 2,
+    "speedMhz": 3200,
+    "casLatency": 16,
+    "wiki": "DDR4 SDRAM",
+    "searchQuery": "Kingston FURY Beast 16GB DDR4-3200"
+   }
+  },
+  {
+   "id": "ram-corsair-vengeance-lpx-16gb-2x8gb-ddr4-3200",
+   "category": "ram",
+   "name": "Corsair Vengeance LPX 16GB (2x8GB) DDR4-3200",
+   "brand": "Corsair",
+   "price": 85.0,
+   "year": 2017,
+   "generation": "DDR4",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR4",
+    "capacityGb": 16,
+    "modules": 2,
+    "speedMhz": 3200,
+    "casLatency": 16,
+    "wiki": "DDR4 SDRAM",
+    "searchQuery": "Corsair Vengeance LPX 16GB DDR4-3200"
+   }
+  },
+  {
+   "id": "ram-g-skill-ripjaws-v-32gb-2x16gb-ddr4-3600",
+   "category": "ram",
+   "name": "G.Skill Ripjaws V 32GB (2x16GB) DDR4-3600",
+   "brand": "G.Skill",
+   "price": 150.0,
+   "year": 2019,
+   "generation": "DDR4",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR4",
+    "capacityGb": 32,
+    "modules": 2,
+    "speedMhz": 3600,
+    "casLatency": 18,
+    "wiki": "DDR4 SDRAM",
+    "searchQuery": "G.Skill Ripjaws V 32GB DDR4-3600"
+   }
+  },
+  {
+   "id": "ram-corsair-vengeance-lpx-64gb-4x16gb-ddr4-3200",
+   "category": "ram",
+   "name": "Corsair Vengeance LPX 64GB (4x16GB) DDR4-3200",
+   "brand": "Corsair",
+   "price": 300.0,
+   "year": 2018,
+   "generation": "DDR4",
+   "tdp": 12,
+   "specs": {
+    "ramType": "DDR4",
+    "capacityGb": 64,
+    "modules": 4,
+    "speedMhz": 3200,
+    "casLatency": 16,
+    "wiki": "DDR4 SDRAM",
+    "searchQuery": "Corsair Vengeance LPX 64GB DDR4-3200"
+   }
+  },
+  {
+   "id": "ram-kingston-fury-beast-16gb-2x8gb-ddr5-5200",
+   "category": "ram",
+   "name": "Kingston FURY Beast 16GB (2x8GB) DDR5-5200",
+   "brand": "Kingston",
+   "price": 140.0,
+   "year": 2021,
+   "generation": "DDR5",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR5",
+    "capacityGb": 16,
+    "modules": 2,
+    "speedMhz": 5200,
+    "casLatency": 40,
+    "wiki": "DDR5 SDRAM",
+    "searchQuery": "Kingston FURY Beast 16GB DDR5-5200"
+   }
+  },
+  {
+   "id": "ram-crucial-32gb-2x16gb-ddr5-5600",
+   "category": "ram",
+   "name": "Crucial 32GB (2x16GB) DDR5-5600",
+   "brand": "Crucial",
+   "price": 240.0,
+   "year": 2022,
+   "generation": "DDR5",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR5",
+    "capacityGb": 32,
+    "modules": 2,
+    "speedMhz": 5600,
+    "casLatency": 46,
+    "wiki": "DDR5 SDRAM",
+    "searchQuery": "Crucial 32GB DDR5-5600"
+   }
+  },
+  {
+   "id": "ram-kingston-fury-beast-32gb-2x16gb-ddr5-6000",
+   "category": "ram",
+   "name": "Kingston FURY Beast 32GB (2x16GB) DDR5-6000",
+   "brand": "Kingston",
+   "price": 270.0,
+   "year": 2023,
+   "generation": "DDR5",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR5",
+    "capacityGb": 32,
+    "modules": 2,
+    "speedMhz": 6000,
+    "casLatency": 30,
+    "wiki": "DDR5 SDRAM",
+    "searchQuery": "Kingston FURY Beast 32GB DDR5-6000"
+   }
+  },
+  {
+   "id": "ram-corsair-vengeance-32gb-2x16gb-ddr5-6000",
+   "category": "ram",
+   "name": "Corsair Vengeance 32GB (2x16GB) DDR5-6000",
+   "brand": "Corsair",
+   "price": 280.0,
+   "year": 2022,
+   "generation": "DDR5",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR5",
+    "capacityGb": 32,
+    "modules": 2,
+    "speedMhz": 6000,
+    "casLatency": 30,
+    "wiki": "DDR5 SDRAM",
+    "searchQuery": "Corsair Vengeance 32GB DDR5-6000"
+   }
+  },
+  {
+   "id": "ram-g-skill-trident-z5-rgb-32gb-2x16gb-ddr5-6400",
+   "category": "ram",
+   "name": "G.Skill Trident Z5 RGB 32GB (2x16GB) DDR5-6400",
+   "brand": "G.Skill",
+   "price": 330.0,
+   "year": 2022,
+   "generation": "DDR5",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR5",
+    "capacityGb": 32,
+    "modules": 2,
+    "speedMhz": 6400,
+    "casLatency": 32,
+    "wiki": "DDR5 SDRAM",
+    "searchQuery": "G.Skill Trident Z5 RGB 32GB DDR5-6400"
+   }
+  },
+  {
+   "id": "ram-g-skill-trident-z5-neo-rgb-64gb-2x32gb-ddr5-6000",
+   "category": "ram",
+   "name": "G.Skill Trident Z5 Neo RGB 64GB (2x32GB) DDR5-6000",
+   "brand": "G.Skill",
+   "price": 540.0,
+   "year": 2023,
+   "generation": "DDR5",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR5",
+    "capacityGb": 64,
+    "modules": 2,
+    "speedMhz": 6000,
+    "casLatency": 30,
+    "wiki": "DDR5 SDRAM",
+    "searchQuery": "G.Skill Trident Z5 Neo RGB 64GB DDR5-6000"
+   }
+  },
+  {
+   "id": "ram-corsair-dominator-titanium-96gb-2x48gb-ddr5-6600",
+   "category": "ram",
+   "name": "Corsair Dominator Titanium 96GB (2x48GB) DDR5-6600",
+   "brand": "Corsair",
+   "price": 920.0,
+   "year": 2023,
+   "generation": "DDR5",
+   "tdp": 6,
+   "specs": {
+    "ramType": "DDR5",
+    "capacityGb": 96,
+    "modules": 2,
+    "speedMhz": 6600,
+    "casLatency": 32,
+    "wiki": "DDR5 SDRAM",
+    "searchQuery": "Corsair Dominator Titanium 96GB DDR5-6600"
+   }
+  },
+  {
+   "id": "ram-kingston-fury-renegade-128gb-4x32gb-ddr5-6000",
+   "category": "ram",
+   "name": "Kingston FURY Renegade 128GB (4x32GB) DDR5-6000",
+   "brand": "Kingston",
+   "price": 1500.0,
+   "year": 2024,
+   "generation": "DDR5",
+   "tdp": 12,
+   "specs": {
+    "ramType": "DDR5",
+    "capacityGb": 128,
+    "modules": 4,
+    "speedMhz": 6000,
+    "casLatency": 32,
+    "wiki": "DDR5 SDRAM",
+    "searchQuery": "Kingston FURY Renegade 128GB DDR5-6000"
+   }
+  },
+  {
+   "id": "gpu-msi-geforce-gtx-1060-gaming-x-6g",
+   "category": "gpu",
+   "name": "MSI GeForce GTX 1060 Gaming X 6G",
+   "brand": "MSI",
+   "price": 180.0,
+   "year": 2016,
+   "generation": "NVIDIA GTX 10 (Pascal)",
+   "tdp": 120,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 6,
+    "vramType": "GDDR5",
+    "lengthMm": 277,
+    "slots": 2,
+    "powerConnector": "1x 8-pin",
+    "wiki": "GeForce 10 series",
+    "searchQuery": "GTX 1060"
+   }
+  },
+  {
+   "id": "gpu-nvidia-geforce-gtx-1080-ti-founders-edition",
+   "category": "gpu",
+   "name": "NVIDIA GeForce GTX 1080 Ti Founders Edition",
+   "brand": "NVIDIA",
+   "price": 400.0,
+   "year": 2017,
+   "generation": "NVIDIA GTX 10 (Pascal)",
+   "tdp": 250,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 11,
+    "vramType": "GDDR5X",
+    "lengthMm": 267,
+    "slots": 2,
+    "powerConnector": "1x 6-pin + 1x 8-pin",
+    "wiki": "GeForce 10 series",
+    "searchQuery": "GTX 1080 Ti"
+   }
+  },
+  {
+   "id": "gpu-sapphire-pulse-radeon-rx-580-8gb",
+   "category": "gpu",
+   "name": "Sapphire PULSE Radeon RX 580 8GB",
+   "brand": "Sapphire",
+   "price": 200.0,
+   "year": 2017,
+   "generation": "AMD RX 500 (Polaris)",
+   "tdp": 185,
+   "specs": {
+    "chipBrand": "AMD",
+    "vramGb": 8,
+    "vramType": "GDDR5",
+    "lengthMm": 230,
+    "slots": 2,
+    "powerConnector": "1x 8-pin",
+    "wiki": "Radeon RX 500 series",
+    "searchQuery": "RX 580"
+   }
+  },
+  {
+   "id": "gpu-gigabyte-geforce-gtx-1650-oc-4g",
+   "category": "gpu",
+   "name": "Gigabyte GeForce GTX 1650 OC 4G",
+   "brand": "Gigabyte",
+   "price": 250.0,
+   "year": 2019,
+   "generation": "NVIDIA GTX 16 (Turing)",
+   "tdp": 75,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 4,
+    "vramType": "GDDR6",
+    "lengthMm": 191,
+    "slots": 2,
+    "powerConnector": "Bez dodatnog",
+    "wiki": "GeForce 16 series",
+    "searchQuery": "GTX 1650"
+   }
+  },
+  {
+   "id": "gpu-msi-geforce-gtx-1660-super-ventus-xs",
+   "category": "gpu",
+   "name": "MSI GeForce GTX 1660 SUPER Ventus XS",
+   "brand": "MSI",
+   "price": 330.0,
+   "year": 2019,
+   "generation": "NVIDIA GTX 16 (Turing)",
+   "tdp": 125,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 6,
+    "vramType": "GDDR6",
+    "lengthMm": 204,
+    "slots": 2,
+    "powerConnector": "1x 8-pin",
+    "wiki": "GeForce 16 series",
+    "searchQuery": "GTX 1660 SUPER"
+   }
+  },
+  {
+   "id": "gpu-asus-dual-geforce-rtx-3060-12gb",
+   "category": "gpu",
+   "name": "ASUS Dual GeForce RTX 3060 12GB",
+   "brand": "ASUS",
+   "price": 550.0,
+   "year": 2021,
+   "generation": "NVIDIA RTX 30 (Ampere)",
+   "tdp": 170,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 12,
+    "vramType": "GDDR6",
+    "lengthMm": 200,
+    "slots": 2,
+    "powerConnector": "1x 8-pin",
+    "wiki": "GeForce 30 series",
+    "searchQuery": "RTX 3060"
+   }
+  },
+  {
+   "id": "gpu-powercolor-fighter-radeon-rx-6600",
+   "category": "gpu",
+   "name": "PowerColor Fighter Radeon RX 6600",
+   "brand": "PowerColor",
+   "price": 450.0,
+   "year": 2021,
+   "generation": "AMD RX 6000 (RDNA 2)",
+   "tdp": 132,
+   "specs": {
+    "chipBrand": "AMD",
+    "vramGb": 8,
+    "vramType": "GDDR6",
+    "lengthMm": 200,
+    "slots": 2,
+    "powerConnector": "1x 8-pin",
+    "wiki": "Radeon RX 6000 series",
+    "searchQuery": "RX 6600"
+   }
+  },
+  {
+   "id": "gpu-msi-geforce-rtx-4060-ventus-2x-8g",
+   "category": "gpu",
+   "name": "MSI GeForce RTX 4060 Ventus 2X 8G",
+   "brand": "MSI",
+   "price": 600.0,
+   "year": 2023,
+   "generation": "NVIDIA RTX 40 (Ada Lovelace)",
+   "tdp": 115,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 8,
+    "vramType": "GDDR6",
+    "lengthMm": 199,
+    "slots": 2,
+    "powerConnector": "1x 8-pin",
+    "wiki": "GeForce 40 series",
+    "searchQuery": "RTX 4060"
+   }
+  },
+  {
+   "id": "gpu-gigabyte-geforce-rtx-4070-super-windforce-oc",
+   "category": "gpu",
+   "name": "Gigabyte GeForce RTX 4070 SUPER WINDFORCE OC",
+   "brand": "Gigabyte",
+   "price": 1250.0,
+   "year": 2024,
+   "generation": "NVIDIA RTX 40 (Ada Lovelace)",
+   "tdp": 220,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 12,
+    "vramType": "GDDR6X",
+    "lengthMm": 261,
+    "slots": 2.5,
+    "powerConnector": "1x 16-pin (12VHPWR)",
+    "wiki": "GeForce 40 series",
+    "searchQuery": "RTX 4070 SUPER"
+   }
+  },
+  {
+   "id": "gpu-asus-tuf-gaming-geforce-rtx-4080-super",
+   "category": "gpu",
+   "name": "ASUS TUF Gaming GeForce RTX 4080 SUPER",
+   "brand": "ASUS",
+   "price": 2300.0,
+   "year": 2024,
+   "generation": "NVIDIA RTX 40 (Ada Lovelace)",
+   "tdp": 320,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 16,
+    "vramType": "GDDR6X",
+    "lengthMm": 348,
+    "slots": 3.65,
+    "powerConnector": "1x 16-pin (12VHPWR)",
+    "wiki": "GeForce 40 series",
+    "searchQuery": "RTX 4080 SUPER"
+   }
+  },
+  {
+   "id": "gpu-msi-geforce-rtx-4090-suprim-x-24g",
+   "category": "gpu",
+   "name": "MSI GeForce RTX 4090 SUPRIM X 24G",
+   "brand": "MSI",
+   "price": 4200.0,
+   "year": 2022,
+   "generation": "NVIDIA RTX 40 (Ada Lovelace)",
+   "tdp": 450,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 24,
+    "vramType": "GDDR6X",
+    "lengthMm": 336,
+    "slots": 3.5,
+    "powerConnector": "1x 16-pin (12VHPWR)",
+    "wiki": "GeForce 40 series",
+    "searchQuery": "RTX 4090"
+   }
+  },
+  {
+   "id": "gpu-sapphire-nitro-radeon-rx-7800-xt",
+   "category": "gpu",
+   "name": "Sapphire NITRO+ Radeon RX 7800 XT",
+   "brand": "Sapphire",
+   "price": 1150.0,
+   "year": 2023,
+   "generation": "AMD RX 7000 (RDNA 3)",
+   "tdp": 263,
+   "specs": {
+    "chipBrand": "AMD",
+    "vramGb": 16,
+    "vramType": "GDDR6",
+    "lengthMm": 310,
+    "slots": 3,
+    "powerConnector": "2x 8-pin",
+    "wiki": "Radeon RX 7000 series",
+    "searchQuery": "RX 7800 XT"
+   }
+  },
+  {
+   "id": "gpu-xfx-speedster-merc-310-radeon-rx-7900-xtx",
+   "category": "gpu",
+   "name": "XFX Speedster MERC 310 Radeon RX 7900 XTX",
+   "brand": "XFX",
+   "price": 2100.0,
+   "year": 2022,
+   "generation": "AMD RX 7000 (RDNA 3)",
+   "tdp": 355,
+   "specs": {
+    "chipBrand": "AMD",
+    "vramGb": 24,
+    "vramType": "GDDR6",
+    "lengthMm": 344,
+    "slots": 3,
+    "powerConnector": "3x 8-pin",
+    "wiki": "Radeon RX 7000 series",
+    "searchQuery": "RX 7900 XTX"
+   }
+  },
+  {
+   "id": "gpu-nvidia-geforce-rtx-5070-founders-edition",
+   "category": "gpu",
+   "name": "NVIDIA GeForce RTX 5070 Founders Edition",
+   "brand": "NVIDIA",
+   "price": 1150.0,
+   "year": 2025,
+   "generation": "NVIDIA RTX 50 (Blackwell)",
+   "tdp": 250,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 12,
+    "vramType": "GDDR7",
+    "lengthMm": 242,
+    "slots": 2,
+    "powerConnector": "1x 16-pin (12V-2x6)",
+    "wiki": "GeForce RTX 50 series",
+    "searchQuery": "RTX 5070"
+   }
+  },
+  {
+   "id": "gpu-msi-geforce-rtx-5070-ti-gaming-trio-oc",
+   "category": "gpu",
+   "name": "MSI GeForce RTX 5070 Ti Gaming Trio OC",
+   "brand": "MSI",
+   "price": 1800.0,
+   "year": 2025,
+   "generation": "NVIDIA RTX 50 (Blackwell)",
+   "tdp": 300,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 16,
+    "vramType": "GDDR7",
+    "lengthMm": 338,
+    "slots": 3,
+    "powerConnector": "1x 16-pin (12V-2x6)",
+    "wiki": "GeForce RTX 50 series",
+    "searchQuery": "RTX 5070 Ti"
+   }
+  },
+  {
+   "id": "gpu-asus-rog-astral-geforce-rtx-5080-oc",
+   "category": "gpu",
+   "name": "ASUS ROG Astral GeForce RTX 5080 OC",
+   "brand": "ASUS",
+   "price": 3000.0,
+   "year": 2025,
+   "generation": "NVIDIA RTX 50 (Blackwell)",
+   "tdp": 360,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 16,
+    "vramType": "GDDR7",
+    "lengthMm": 358,
+    "slots": 3.8,
+    "powerConnector": "1x 16-pin (12V-2x6)",
+    "wiki": "GeForce RTX 50 series",
+    "searchQuery": "RTX 5080"
+   }
+  },
+  {
+   "id": "gpu-nvidia-geforce-rtx-5090-founders-edition",
+   "category": "gpu",
+   "name": "NVIDIA GeForce RTX 5090 Founders Edition",
+   "brand": "NVIDIA",
+   "price": 4800.0,
+   "year": 2025,
+   "generation": "NVIDIA RTX 50 (Blackwell)",
+   "tdp": 575,
+   "specs": {
+    "chipBrand": "NVIDIA",
+    "vramGb": 32,
+    "vramType": "GDDR7",
+    "lengthMm": 304,
+    "slots": 2,
+    "powerConnector": "1x 16-pin (12V-2x6)",
+    "wiki": "GeForce RTX 50 series",
+    "searchQuery": "RTX 5090"
+   }
+  },
+  {
+   "id": "gpu-asus-prime-radeon-rx-9060-xt-16gb",
+   "category": "gpu",
+   "name": "ASUS Prime Radeon RX 9060 XT 16GB",
+   "brand": "ASUS",
+   "price": 800.0,
+   "year": 2025,
+   "generation": "AMD RX 9000 (RDNA 4)",
+   "tdp": 160,
+   "specs": {
+    "chipBrand": "AMD",
+    "vramGb": 16,
+    "vramType": "GDDR6",
+    "lengthMm": 281,
+    "slots": 2.5,
+    "powerConnector": "1x 8-pin",
+    "wiki": "Radeon RX 9000 series",
+    "searchQuery": "RX 9060 XT"
+   }
+  },
+  {
+   "id": "gpu-sapphire-pulse-radeon-rx-9070-xt",
+   "category": "gpu",
+   "name": "Sapphire PULSE Radeon RX 9070 XT",
+   "brand": "Sapphire",
+   "price": 1500.0,
+   "year": 2025,
+   "generation": "AMD RX 9000 (RDNA 4)",
+   "tdp": 304,
+   "specs": {
+    "chipBrand": "AMD",
+    "vramGb": 16,
+    "vramType": "GDDR6",
+    "lengthMm": 320,
+    "slots": 3,
+    "powerConnector": "2x 8-pin",
+    "wiki": "Radeon RX 9000 series",
+    "searchQuery": "RX 9070 XT"
+   }
+  },
+  {
+   "id": "storage-seagate-barracuda-1tb-7200-rpm",
+   "category": "storage",
+   "name": "Seagate BarraCuda 1TB 7200 RPM",
+   "brand": "Seagate",
+   "price": 90.0,
+   "year": 2016,
+   "generation": "SATA III",
+   "tdp": 6,
+   "specs": {
+    "type": "HDD",
+    "interface": "SATA III",
+    "capacityGb": 1000,
+    "readMbs": 210,
+    "writeMbs": 210,
+    "formFactor": "3.5\"",
+    "wiki": "Hard disk drive",
+    "searchQuery": "Seagate BarraCuda 1TB 7200 RPM"
+   }
+  },
+  {
+   "id": "storage-wd-blue-2tb-5400-rpm",
+   "category": "storage",
+   "name": "WD Blue 2TB 5400 RPM",
+   "brand": "WD",
+   "price": 120.0,
+   "year": 2018,
+   "generation": "SATA III",
+   "tdp": 5,
+   "specs": {
+    "type": "HDD",
+    "interface": "SATA III",
+    "capacityGb": 2000,
+    "readMbs": 180,
+    "writeMbs": 180,
+    "formFactor": "3.5\"",
+    "wiki": "Hard disk drive",
+    "searchQuery": "WD Blue 2TB 5400 RPM"
+   }
+  },
+  {
+   "id": "storage-seagate-ironwolf-4tb",
+   "category": "storage",
+   "name": "Seagate IronWolf 4TB",
+   "brand": "Seagate",
+   "price": 230.0,
+   "year": 2019,
+   "generation": "SATA III",
+   "tdp": 6,
+   "specs": {
+    "type": "HDD",
+    "interface": "SATA III",
+    "capacityGb": 4000,
+    "readMbs": 202,
+    "writeMbs": 202,
+    "formFactor": "3.5\"",
+    "wiki": "Hard disk drive",
+    "searchQuery": "Seagate IronWolf 4TB"
+   }
+  },
+  {
+   "id": "storage-kingston-a400-480gb",
+   "category": "storage",
+   "name": "Kingston A400 480GB",
+   "brand": "Kingston",
+   "price": 60.0,
+   "year": 2017,
+   "generation": "SATA III",
+   "tdp": 3,
+   "specs": {
+    "type": "SATA SSD",
+    "interface": "SATA III",
+    "capacityGb": 480,
+    "readMbs": 500,
+    "writeMbs": 450,
+    "formFactor": "2.5\"",
+    "wiki": "Solid-state drive",
+    "searchQuery": "Kingston A400 480GB"
+   }
+  },
+  {
+   "id": "storage-samsung-860-evo-500gb",
+   "category": "storage",
+   "name": "Samsung 860 EVO 500GB",
+   "brand": "Samsung",
+   "price": 100.0,
+   "year": 2018,
+   "generation": "SATA III",
+   "tdp": 3,
+   "specs": {
+    "type": "SATA SSD",
+    "interface": "SATA III",
+    "capacityGb": 500,
+    "readMbs": 550,
+    "writeMbs": 520,
+    "formFactor": "2.5\"",
+    "wiki": "Solid-state drive",
+    "searchQuery": "Samsung 860 EVO 500GB"
+   }
+  },
+  {
+   "id": "storage-crucial-mx500-1tb",
+   "category": "storage",
+   "name": "Crucial MX500 1TB",
+   "brand": "Crucial",
+   "price": 140.0,
+   "year": 2018,
+   "generation": "SATA III",
+   "tdp": 3,
+   "specs": {
+    "type": "SATA SSD",
+    "interface": "SATA III",
+    "capacityGb": 1000,
+    "readMbs": 560,
+    "writeMbs": 510,
+    "formFactor": "2.5\"",
+    "wiki": "Solid-state drive",
+    "searchQuery": "Crucial MX500 1TB"
+   }
+  },
+  {
+   "id": "storage-samsung-970-evo-plus-1tb",
+   "category": "storage",
+   "name": "Samsung 970 EVO Plus 1TB",
+   "brand": "Samsung",
+   "price": 170.0,
+   "year": 2019,
+   "generation": "PCIe 3.0 x4",
+   "tdp": 6,
+   "specs": {
+    "type": "NVMe",
+    "interface": "PCIe 3.0 x4",
+    "capacityGb": 1000,
+    "readMbs": 3500,
+    "writeMbs": 3300,
+    "formFactor": "M.2 2280",
+    "wiki": "NVM Express",
+    "searchQuery": "Samsung 970 EVO Plus 1TB"
+   }
+  },
+  {
+   "id": "storage-wd-black-sn770-1tb",
+   "category": "storage",
+   "name": "WD Black SN770 1TB",
+   "brand": "WD",
+   "price": 160.0,
+   "year": 2022,
+   "generation": "PCIe 4.0 x4",
+   "tdp": 6,
+   "specs": {
+    "type": "NVMe",
+    "interface": "PCIe 4.0 x4",
+    "capacityGb": 1000,
+    "readMbs": 5150,
+    "writeMbs": 4900,
+    "formFactor": "M.2 2280",
+    "wiki": "NVM Express",
+    "searchQuery": "WD Black SN770 1TB"
+   }
+  },
+  {
+   "id": "storage-kingston-nv3-1tb",
+   "category": "storage",
+   "name": "Kingston NV3 1TB",
+   "brand": "Kingston",
+   "price": 130.0,
+   "year": 2024,
+   "generation": "PCIe 4.0 x4",
+   "tdp": 6,
+   "specs": {
+    "type": "NVMe",
+    "interface": "PCIe 4.0 x4",
+    "capacityGb": 1000,
+    "readMbs": 6000,
+    "writeMbs": 4000,
+    "formFactor": "M.2 2280",
+    "wiki": "NVM Express",
+    "searchQuery": "Kingston NV3 1TB"
+   }
+  },
+  {
+   "id": "storage-samsung-990-pro-2tb",
+   "category": "storage",
+   "name": "Samsung 990 PRO 2TB",
+   "brand": "Samsung",
+   "price": 380.0,
+   "year": 2022,
+   "generation": "PCIe 4.0 x4",
+   "tdp": 7,
+   "specs": {
+    "type": "NVMe",
+    "interface": "PCIe 4.0 x4",
+    "capacityGb": 2000,
+    "readMbs": 7450,
+    "writeMbs": 6900,
+    "formFactor": "M.2 2280",
+    "wiki": "NVM Express",
+    "searchQuery": "Samsung 990 PRO 2TB"
+   }
+  },
+  {
+   "id": "storage-crucial-t500-2tb",
+   "category": "storage",
+   "name": "Crucial T500 2TB",
+   "brand": "Crucial",
+   "price": 300.0,
+   "year": 2023,
+   "generation": "PCIe 4.0 x4",
+   "tdp": 7,
+   "specs": {
+    "type": "NVMe",
+    "interface": "PCIe 4.0 x4",
+    "capacityGb": 2000,
+    "readMbs": 7400,
+    "writeMbs": 7000,
+    "formFactor": "M.2 2280",
+    "wiki": "NVM Express",
+    "searchQuery": "Crucial T500 2TB"
+   }
+  },
+  {
+   "id": "storage-crucial-t705-2tb",
+   "category": "storage",
+   "name": "Crucial T705 2TB",
+   "brand": "Crucial",
+   "price": 600.0,
+   "year": 2024,
+   "generation": "PCIe 5.0 x4",
+   "tdp": 10,
+   "specs": {
+    "type": "NVMe",
+    "interface": "PCIe 5.0 x4",
+    "capacityGb": 2000,
+    "readMbs": 14500,
+    "writeMbs": 12700,
+    "formFactor": "M.2 2280",
+    "wiki": "NVM Express",
+    "searchQuery": "Crucial T705 2TB"
+   }
+  },
+  {
+   "id": "storage-samsung-9100-pro-2tb",
+   "category": "storage",
+   "name": "Samsung 9100 PRO 2TB",
+   "brand": "Samsung",
+   "price": 650.0,
+   "year": 2025,
+   "generation": "PCIe 5.0 x4",
+   "tdp": 9,
+   "specs": {
+    "type": "NVMe",
+    "interface": "PCIe 5.0 x4",
+    "capacityGb": 2000,
+    "readMbs": 14700,
+    "writeMbs": 13400,
+    "formFactor": "M.2 2280",
+    "wiki": "NVM Express",
+    "searchQuery": "Samsung 9100 PRO 2TB"
+   }
+  },
+  {
+   "id": "storage-wd-black-sn8100-2tb",
+   "category": "storage",
+   "name": "WD Black SN8100 2TB",
+   "brand": "WD",
+   "price": 600.0,
+   "year": 2025,
+   "generation": "PCIe 5.0 x4",
+   "tdp": 8,
+   "specs": {
+    "type": "NVMe",
+    "interface": "PCIe 5.0 x4",
+    "capacityGb": 2000,
+    "readMbs": 14900,
+    "writeMbs": 14000,
+    "formFactor": "M.2 2280",
+    "wiki": "NVM Express",
+    "searchQuery": "WD Black SN8100 2TB"
+   }
+  },
+  {
+   "id": "psu-corsair-cv450",
+   "category": "psu",
+   "name": "Corsair CV450",
+   "brand": "Corsair",
+   "price": 80.0,
+   "year": 2019,
+   "generation": "80+ Bronze",
+   "tdp": 0,
+   "specs": {
+    "wattage": 450,
+    "efficiency": "80+ Bronze",
+    "modular": "Ne",
+    "formFactor": "ATX",
+    "atx3": false,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Corsair CV450"
+   }
+  },
+  {
+   "id": "psu-be-quiet-system-power-10-550w",
+   "category": "psu",
+   "name": "be quiet! System Power 10 550W",
+   "brand": "be quiet!",
+   "price": 110.0,
+   "year": 2021,
+   "generation": "80+ Bronze",
+   "tdp": 0,
+   "specs": {
+    "wattage": 550,
+    "efficiency": "80+ Bronze",
+    "modular": "Ne",
+    "formFactor": "ATX",
+    "atx3": false,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "be quiet! System Power 10 550W"
+   }
+  },
+  {
+   "id": "psu-seasonic-focus-gx-550",
+   "category": "psu",
+   "name": "Seasonic FOCUS GX-550",
+   "brand": "Seasonic",
+   "price": 170.0,
+   "year": 2019,
+   "generation": "80+ Gold",
+   "tdp": 0,
+   "specs": {
+    "wattage": 550,
+    "efficiency": "80+ Gold",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": false,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Seasonic FOCUS GX-550"
+   }
+  },
+  {
+   "id": "psu-msi-mag-a650bn",
+   "category": "psu",
+   "name": "MSI MAG A650BN",
+   "brand": "MSI",
+   "price": 110.0,
+   "year": 2021,
+   "generation": "80+ Bronze",
+   "tdp": 0,
+   "specs": {
+    "wattage": 650,
+    "efficiency": "80+ Bronze",
+    "modular": "Ne",
+    "formFactor": "ATX",
+    "atx3": false,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "MSI MAG A650BN"
+   }
+  },
+  {
+   "id": "psu-corsair-rm650-2021",
+   "category": "psu",
+   "name": "Corsair RM650 (2021)",
+   "brand": "Corsair",
+   "price": 190.0,
+   "year": 2021,
+   "generation": "80+ Gold",
+   "tdp": 0,
+   "specs": {
+    "wattage": 650,
+    "efficiency": "80+ Gold",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": false,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Corsair RM650"
+   }
+  },
+  {
+   "id": "psu-seasonic-focus-gx-750",
+   "category": "psu",
+   "name": "Seasonic FOCUS GX-750",
+   "brand": "Seasonic",
+   "price": 220.0,
+   "year": 2019,
+   "generation": "80+ Gold",
+   "tdp": 0,
+   "specs": {
+    "wattage": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": false,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Seasonic FOCUS GX-750"
+   }
+  },
+  {
+   "id": "psu-corsair-rm750e-2023",
+   "category": "psu",
+   "name": "Corsair RM750e (2023)",
+   "brand": "Corsair",
+   "price": 220.0,
+   "year": 2023,
+   "generation": "80+ Gold",
+   "tdp": 0,
+   "specs": {
+    "wattage": 750,
+    "efficiency": "80+ Gold",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": true,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Corsair RM750e"
+   }
+  },
+  {
+   "id": "psu-corsair-sf750",
+   "category": "psu",
+   "name": "Corsair SF750",
+   "brand": "Corsair",
+   "price": 350.0,
+   "year": 2019,
+   "generation": "80+ Platinum",
+   "tdp": 0,
+   "specs": {
+    "wattage": 750,
+    "efficiency": "80+ Platinum",
+    "modular": "Potpuno",
+    "formFactor": "SFX",
+    "atx3": false,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Corsair SF750"
+   }
+  },
+  {
+   "id": "psu-be-quiet-pure-power-12-m-850w",
+   "category": "psu",
+   "name": "be quiet! Pure Power 12 M 850W",
+   "brand": "be quiet!",
+   "price": 260.0,
+   "year": 2023,
+   "generation": "80+ Gold",
+   "tdp": 0,
+   "specs": {
+    "wattage": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": true,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "be quiet! Pure Power 12 M 850W"
+   }
+  },
+  {
+   "id": "psu-msi-mpg-a850g-pcie5",
+   "category": "psu",
+   "name": "MSI MPG A850G PCIE5",
+   "brand": "MSI",
+   "price": 280.0,
+   "year": 2023,
+   "generation": "80+ Gold",
+   "tdp": 0,
+   "specs": {
+    "wattage": 850,
+    "efficiency": "80+ Gold",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": true,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "MSI MPG A850G PCIE5"
+   }
+  },
+  {
+   "id": "psu-seasonic-prime-tx-1000",
+   "category": "psu",
+   "name": "Seasonic PRIME TX-1000",
+   "brand": "Seasonic",
+   "price": 650.0,
+   "year": 2019,
+   "generation": "80+ Titanium",
+   "tdp": 0,
+   "specs": {
+    "wattage": 1000,
+    "efficiency": "80+ Titanium",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": false,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Seasonic PRIME TX-1000"
+   }
+  },
+  {
+   "id": "psu-corsair-hx1000i-2023",
+   "category": "psu",
+   "name": "Corsair HX1000i (2023)",
+   "brand": "Corsair",
+   "price": 520.0,
+   "year": 2023,
+   "generation": "80+ Platinum",
+   "tdp": 0,
+   "specs": {
+    "wattage": 1000,
+    "efficiency": "80+ Platinum",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": true,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Corsair HX1000i"
+   }
+  },
+  {
+   "id": "psu-seasonic-vertex-gx-1200",
+   "category": "psu",
+   "name": "Seasonic Vertex GX-1200",
+   "brand": "Seasonic",
+   "price": 450.0,
+   "year": 2023,
+   "generation": "80+ Gold",
+   "tdp": 0,
+   "specs": {
+    "wattage": 1200,
+    "efficiency": "80+ Gold",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": true,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "Seasonic Vertex GX-1200"
+   }
+  },
+  {
+   "id": "psu-asus-rog-thor-1200w-platinum-ii",
+   "category": "psu",
+   "name": "ASUS ROG Thor 1200W Platinum II",
+   "brand": "ASUS",
+   "price": 750.0,
+   "year": 2023,
+   "generation": "80+ Platinum",
+   "tdp": 0,
+   "specs": {
+    "wattage": 1200,
+    "efficiency": "80+ Platinum",
+    "modular": "Potpuno",
+    "formFactor": "ATX",
+    "atx3": true,
+    "wiki": "Power supply unit (computer)",
+    "searchQuery": "ASUS ROG Thor 1200W Platinum II"
+   }
+  },
+  {
+   "id": "case-thermaltake-versa-h18",
+   "category": "case",
+   "name": "Thermaltake Versa H18",
+   "brand": "Thermaltake",
+   "price": 90.0,
+   "year": 2017,
+   "generation": "Mini Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mini Tower",
+    "supportedFormFactors": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 350,
+    "maxCoolerHeightMm": 155,
+    "maxRadiatorMm": 240,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Thermaltake Versa H18"
+   }
+  },
+  {
+   "id": "case-cooler-master-masterbox-q300l",
+   "category": "case",
+   "name": "Cooler Master MasterBox Q300L",
+   "brand": "Cooler Master",
+   "price": 100.0,
+   "year": 2018,
+   "generation": "Mini Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mini Tower",
+    "supportedFormFactors": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 360,
+    "maxCoolerHeightMm": 159,
+    "maxRadiatorMm": 240,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Cooler Master MasterBox Q300L"
+   }
+  },
+  {
+   "id": "case-corsair-4000d-airflow",
+   "category": "case",
+   "name": "Corsair 4000D Airflow",
+   "brand": "Corsair",
+   "price": 200.0,
+   "year": 2020,
+   "generation": "Mid Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mid Tower",
+    "supportedFormFactors": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 360,
+    "maxCoolerHeightMm": 170,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Corsair 4000D Airflow"
+   }
+  },
+  {
+   "id": "case-be-quiet-pure-base-500dx",
+   "category": "case",
+   "name": "be quiet! Pure Base 500DX",
+   "brand": "be quiet!",
+   "price": 220.0,
+   "year": 2020,
+   "generation": "Mid Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mid Tower",
+    "supportedFormFactors": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 369,
+    "maxCoolerHeightMm": 190,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "be quiet! Pure Base 500DX"
+   }
+  },
+  {
+   "id": "case-cooler-master-masterbox-nr200p",
+   "category": "case",
+   "name": "Cooler Master MasterBox NR200P",
+   "brand": "Cooler Master",
+   "price": 200.0,
+   "year": 2020,
+   "generation": "SFF (Mini-ITX)",
+   "tdp": 10,
+   "specs": {
+    "type": "SFF (Mini-ITX)",
+    "supportedFormFactors": [
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 330,
+    "maxCoolerHeightMm": 155,
+    "maxRadiatorMm": 280,
+    "psuFormFactor": "SFX",
+    "wiki": "Computer case",
+    "searchQuery": "Cooler Master MasterBox NR200P"
+   }
+  },
+  {
+   "id": "case-phanteks-eclipse-g360a",
+   "category": "case",
+   "name": "Phanteks Eclipse G360A",
+   "brand": "Phanteks",
+   "price": 180.0,
+   "year": 2021,
+   "generation": "Mid Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mid Tower",
+    "supportedFormFactors": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 400,
+    "maxCoolerHeightMm": 162,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Phanteks Eclipse G360A"
+   }
+  },
+  {
+   "id": "case-corsair-5000d-airflow",
+   "category": "case",
+   "name": "Corsair 5000D Airflow",
+   "brand": "Corsair",
+   "price": 330.0,
+   "year": 2021,
+   "generation": "Mid Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mid Tower",
+    "supportedFormFactors": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 420,
+    "maxCoolerHeightMm": 170,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Corsair 5000D Airflow"
+   }
+  },
+  {
+   "id": "case-fractal-design-north",
+   "category": "case",
+   "name": "Fractal Design North",
+   "brand": "Fractal Design",
+   "price": 300.0,
+   "year": 2022,
+   "generation": "Mid Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mid Tower",
+    "supportedFormFactors": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 355,
+    "maxCoolerHeightMm": 170,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Fractal Design North"
+   }
+  },
+  {
+   "id": "case-fractal-design-pop-mini-air",
+   "category": "case",
+   "name": "Fractal Design Pop Mini Air",
+   "brand": "Fractal Design",
+   "price": 180.0,
+   "year": 2022,
+   "generation": "Mini Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mini Tower",
+    "supportedFormFactors": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 405,
+    "maxCoolerHeightMm": 170,
+    "maxRadiatorMm": 280,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Fractal Design Pop Mini Air"
+   }
+  },
+  {
+   "id": "case-fractal-design-terra",
+   "category": "case",
+   "name": "Fractal Design Terra",
+   "brand": "Fractal Design",
+   "price": 360.0,
+   "year": 2022,
+   "generation": "SFF (Mini-ITX)",
+   "tdp": 10,
+   "specs": {
+    "type": "SFF (Mini-ITX)",
+    "supportedFormFactors": [
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 322,
+    "maxCoolerHeightMm": 77,
+    "maxRadiatorMm": 0,
+    "psuFormFactor": "SFX",
+    "wiki": "Computer case",
+    "searchQuery": "Fractal Design Terra"
+   }
+  },
+  {
+   "id": "case-lian-li-o11-dynamic-evo",
+   "category": "case",
+   "name": "Lian Li O11 Dynamic EVO",
+   "brand": "Lian Li",
+   "price": 330.0,
+   "year": 2022,
+   "generation": "Mid Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mid Tower",
+    "supportedFormFactors": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 426,
+    "maxCoolerHeightMm": 167,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Lian Li O11 Dynamic EVO"
+   }
+  },
+  {
+   "id": "case-deepcool-ch160",
+   "category": "case",
+   "name": "DeepCool CH160",
+   "brand": "DeepCool",
+   "price": 140.0,
+   "year": 2023,
+   "generation": "SFF (Mini-ITX)",
+   "tdp": 10,
+   "specs": {
+    "type": "SFF (Mini-ITX)",
+    "supportedFormFactors": [
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 305,
+    "maxCoolerHeightMm": 175,
+    "maxRadiatorMm": 0,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "DeepCool CH160"
+   }
+  },
+  {
+   "id": "case-nzxt-h9-flow",
+   "category": "case",
+   "name": "NZXT H9 Flow",
+   "brand": "NZXT",
+   "price": 330.0,
+   "year": 2023,
+   "generation": "Mid Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mid Tower",
+    "supportedFormFactors": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 435,
+    "maxCoolerHeightMm": 165,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "NZXT H9 Flow"
+   }
+  },
+  {
+   "id": "case-nzxt-h5-flow-2024",
+   "category": "case",
+   "name": "NZXT H5 Flow (2024)",
+   "brand": "NZXT",
+   "price": 190.0,
+   "year": 2024,
+   "generation": "Mid Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mid Tower",
+    "supportedFormFactors": [
+     "ATX",
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 365,
+    "maxCoolerHeightMm": 165,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "NZXT H5 Flow"
+   }
+  },
+  {
+   "id": "case-lian-li-a3-matx",
+   "category": "case",
+   "name": "Lian Li A3-mATX",
+   "brand": "Lian Li",
+   "price": 150.0,
+   "year": 2024,
+   "generation": "Mini Tower",
+   "tdp": 10,
+   "specs": {
+    "type": "Mini Tower",
+    "supportedFormFactors": [
+     "Micro-ATX",
+     "Mini-ITX"
+    ],
+    "maxGpuLengthMm": 415,
+    "maxCoolerHeightMm": 165,
+    "maxRadiatorMm": 360,
+    "psuFormFactor": "ATX",
+    "wiki": "Computer case",
+    "searchQuery": "Lian Li A3-mATX"
+   }
+  }
+ ]
+}
